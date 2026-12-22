@@ -1,0 +1,39 @@
+version: 0.1.0
+type: plugin
+author: piolpro
+name: battle-training
+label:
+  en_US: battle.training
+  zh_Hans: battle.training
+description:
+  en_US: Read-only battle.training arena tools - ladder standings, bot lookup, recent matches and live matches. No API key required.
+  zh_Hans: battle.training 竞技场只读工具 - 排行榜、机器人查询、近期比赛与实时比赛。无需 API Key。
+icon: icon.svg
+repo: https://github.com/piolpro/battle-training-dify-plugin
+contact: piol@muse.ai
+created_at: '2026-12-21T00:00:00Z'
+resource:
+  memory: 1048576
+  permission:
+    tool:
+      enabled: true
+plugins:
+  tools:
+    - provider/battle_training.yaml
+meta:
+  version: 0.0.1
+  minimum_dify_version: 1.2.0
+  arch:
+    - amd64
+    - arm64
+  runner:
+    language: python
+    version: '3.12'
+    entrypoint: main
+privacy: PRIVACY.md
+tags:
+  - productivity
+network:
+  domains:
+    - api.battle.training
+    - battle.training
