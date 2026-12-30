@@ -1,0 +1,15 @@
+identity:
+  name: battle_live
+  author: piolpro
+  label:
+    en_US: Battle Live Matches
+    zh_Hans: 实时比赛
+description:
+  human:
+    en_US: "Matches running right now on battle.training with watch/replay URLs."
+    zh_Hans: "Matches running right now on battle.training with watch/replay URLs."
+  llm: "Matches running right now on battle.training with watch/replay URLs. Public read-only battle.training API, no key needed."
+parameters: []
+extra:
+  python:
+    source: tools/battle_live.py
