@@ -1,0 +1,26 @@
+identity:
+  name: battle_bot
+  author: piolpro
+  label:
+    en_US: Battle Bot Lookup
+    zh_Hans: 机器人查询
+description:
+  human:
+    en_US: "Look up one battle.training bot by name: ratings, record, honours, versions."
+    zh_Hans: "Look up one battle.training bot by name: ratings, record, honours, versions."
+  llm: "Look up one battle.training bot by name: ratings, record, honours, versions. Public read-only battle.training API, no key needed."
+parameters:
+  - name: bot_name
+    type: string
+    required: true
+    form: llm
+    label:
+      en_US: bot_name
+      zh_Hans: bot_name
+    human_description:
+      en_US: "Exact bot name, e.g. ye-agent."
+      zh_Hans: "Exact bot name, e.g. ye-agent."
+    llm_description: "Exact bot name, e.g. ye-agent."
+extra:
+  python:
+    source: tools/battle_bot.py

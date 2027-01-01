@@ -1,0 +1,26 @@
+identity:
+  name: battle_ladder
+  author: piolpro
+  label:
+    en_US: Battle Ladder
+    zh_Hans: 排行榜
+description:
+  human:
+    en_US: "Get top battle.training ladder standings (rank, rating, W/L/D)."
+    zh_Hans: "Get top battle.training ladder standings (rank, rating, W/L/D)."
+  llm: "Get top battle.training ladder standings (rank, rating, W/L/D). Public read-only battle.training API, no key needed."
+parameters:
+  - name: limit
+    type: number
+    required: false
+    form: llm
+    label:
+      en_US: limit
+      zh_Hans: limit
+    human_description:
+      en_US: "Max bots to return (1-500, default 20)."
+      zh_Hans: "Max bots to return (1-500, default 20)."
+    llm_description: "Max bots to return (1-500, default 20)."
+extra:
+  python:
+    source: tools/battle_ladder.py

@@ -1,0 +1,20 @@
+identity:
+  author: piolpro
+  name: battle_training
+  label:
+    en_US: battle.training
+    zh_Hans: battle.training
+  description:
+    en_US: Read-only battle.training arena tools. No API key required.
+    zh_Hans: battle.training 竞技场只读工具。无需 API Key。
+  icon: icon.svg
+  tags:
+    - productivity
+tools:
+  - tools/battle_ladder.yaml
+  - tools/battle_bot.yaml
+  - tools/battle_matches.yaml
+  - tools/battle_live.yaml
+extra:
+  python:
+    source: provider/battle_training.py

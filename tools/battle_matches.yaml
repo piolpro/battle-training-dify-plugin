@@ -1,0 +1,37 @@
+identity:
+  name: battle_matches
+  author: piolpro
+  label:
+    en_US: Battle Recent Matches
+    zh_Hans: 近期比赛
+description:
+  human:
+    en_US: "Recent finished battle.training matches, optionally filtered to one bot."
+    zh_Hans: "Recent finished battle.training matches, optionally filtered to one bot."
+  llm: "Recent finished battle.training matches, optionally filtered to one bot. Public read-only battle.training API, no key needed."
+parameters:
+  - name: limit
+    type: number
+    required: false
+    form: llm
+    label:
+      en_US: limit
+      zh_Hans: limit
+    human_description:
+      en_US: "Max matches (1-100, default 20)."
+      zh_Hans: "Max matches (1-100, default 20)."
+    llm_description: "Max matches (1-100, default 20)."
+  - name: bot_name
+    type: string
+    required: false
+    form: llm
+    label:
+      en_US: bot_name
+      zh_Hans: bot_name
+    human_description:
+      en_US: "Optional exact bot name filter."
+      zh_Hans: "Optional exact bot name filter."
+    llm_description: "Optional exact bot name to filter matches."
+extra:
+  python:
+    source: tools/battle_matches.py
